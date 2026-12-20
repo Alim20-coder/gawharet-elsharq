@@ -870,15 +870,28 @@ html[dir="ltr"] .hero-overlay-light {
   overflow: hidden;
   border: 1px solid var(--color-border-strong);
   box-shadow: var(--shadow-gold-sm);
-  height: 100%;
-  min-height: 300px;
+  width: 100%;
+  max-height: 360px;
 }
 
 .royal-modal .article-modal-img-wrap img {
   width: 100%;
-  height: 100%;
+  height: 340px;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 22%;
+}
+
+.royal-modal .modal-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.royal-modal .modal-body::-webkit-scrollbar-track {
+  background: #0d0b08;
+}
+
+.royal-modal .modal-body::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-gold-bright), var(--color-gold-dark));
+  border-radius: 999px;
 }
 
 .royal-modal .article-benefits-list {
@@ -1336,3 +1349,31 @@ html[dir="ltr"] .footer-links a:hover {
     transform: none;
   }
 }
+
+
+/* ===== إضافات: محتوى طويل، روابط مقالات، أحياء ===== */
+.blog-card-link { display: block; height: 100%; text-decoration: none; color: inherit; }
+.article-sec-title { color: var(--color-gold-bright); font-weight: 800; font-size: 1.15rem; margin: 1.7rem 0 0.8rem; }
+.royal-modal .article-modal-img-wrap { position: sticky; top: 0; }
+#articleModalParagraphs a, .prose-block a, .accordion-body a, .section-subtitle a {
+  color: var(--color-gold-bright); text-decoration: underline; text-underline-offset: 4px;
+}
+.related-list { list-style: none; padding: 0; margin: 0; }
+.related-list li { margin-bottom: 8px; }
+.related-list a {
+  display: flex; align-items: center; gap: 10px; padding: 12px 16px;
+  border: 1px solid var(--color-border); border-radius: var(--radius-sm);
+  color: var(--color-ivory); text-decoration: none; background: rgba(18, 16, 12, 0.7);
+  transition: var(--transition-royal); height: 100%;
+}
+.related-list a i { color: var(--color-gold); }
+.related-list a:hover { border-color: var(--color-gold-bright); color: var(--color-gold-bright); transform: translateY(-2px); }
+.prose-block { max-width: 980px; margin: 0 auto; }
+.prose-block p { line-height: 2; margin-bottom: 1.1rem; font-size: 1.02rem; }
+.district-chip {
+  display: inline-block; padding: 6px 14px; border-radius: 999px; font-size: 0.88rem;
+  border: 1px solid var(--color-border); color: var(--color-ivory); background: rgba(212, 175, 55, 0.08);
+}
+.checklist-plain { list-style: none; padding: 0; margin: 0; }
+.checklist-plain li { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 12px; color: var(--color-muted); line-height: 1.9; }
+.checklist-plain li i { color: var(--color-gold); margin-top: 8px; }
